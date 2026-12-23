@@ -5,6 +5,8 @@
 
 線上版：https://chiaki.uk/retro-utau-web/
 
+![Retro UTAU 的畫面](public/cover.png)
+
 ## 開發
 
 ```
@@ -49,7 +51,7 @@ npm run build:wasm
 ## 上線
 
 推到 `main` 後，`.github/workflows/pages.yml` 會跑測試、建置，再發布到 GitHub Pages。Pages 的來源要設成 GitHub Actions。
-路徑都是相對的，換網址或子目錄不用改設定。使用者要關掉所有分頁再開，才會換到新版本。
+路徑都是相對的，換網址時只要改 `index.html` 裡的 canonical 與 `og:` 網址。使用者要關掉所有分頁再開，才會換到新版本。
 
 ## 外掛
 
