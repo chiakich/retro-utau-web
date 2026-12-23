@@ -1,0 +1,5 @@
+name=Chiaki VCV
+image=icon.bmp
+author=Chiaki
+web=https://chiaki.ch/character/chiaki
+version=1.2

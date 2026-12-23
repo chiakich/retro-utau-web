@@ -1,0 +1,5 @@
+name=Chiaki CV
+image=icon.bmp
+author=Chiaki
+web=https://chiaki.ch/character/chiaki
+version=1.2
